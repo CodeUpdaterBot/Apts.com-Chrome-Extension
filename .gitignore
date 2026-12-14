@@ -1,16 +1,21 @@
-# Editors / OS
-.vscode/
-.idea/
-.DS_Store
-Thumbs.db
+# nothing here is needed to run the extension - plain files, loaded unpacked
+node_modules/
+package-lock.json
+npm-debug.log*
 
-# Packaged output
-*.zip
-*.crx
-*.pem
-
-# Local AI-assistant instructions (never commit)
+# AI agent instruction files: kept on disk, never published
 AGENTS.md
+CLAUDE.md
 SOUL.md
 .hermes.md
-CLAUDE.md
+.claude/
+.agents/
+
+# generated test scaffolding
+_test-page.html
+test-output/
+
+# OS noise
+Thumbs.db
+Desktop.ini
+.DS_Store

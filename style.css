@@ -47,6 +47,15 @@ h1 {
     overflow-y: auto;
 }
 
+/* summary line above the tiles: "N outstanding of M lease(s) checked" */
+.scan-summary {
+    font-size: 0.8rem;
+    color: var(--secondary-text);
+    margin: 0 0 8px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--tile-border);
+}
+
 /* ----------------------------------
    Custom scrollbar for .list & body
 ------------------------------------- */
@@ -167,6 +176,10 @@ pre.output {
 }
 .tile .rhs .in-progress-emoji {
     font-size: 1rem;
+}
+.tile .rhs .in-progress-text {
+    font-size: 0.8rem;
+    color: var(--secondary-text);
 }
 
 /* Theme toggle & download buttons */
