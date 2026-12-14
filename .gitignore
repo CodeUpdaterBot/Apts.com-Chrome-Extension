@@ -15,6 +15,9 @@ SOUL.md
 _test-page.html
 test-output/
 
+# packaged builds for the Chrome Web Store upload
+dist/
+
 # OS noise
 Thumbs.db
 Desktop.ini
